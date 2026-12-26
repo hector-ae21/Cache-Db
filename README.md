@@ -79,3 +79,7 @@ All stored data is compressed into a single zip file for each collection.
 
 [gradle]: https://gradle.org
 [picocli]: https://picocli.info
+
+## Support
+
+If this project is useful to you, you can support its maintenance on [Ko-fi](https://ko-fi.com/hectorae21).
